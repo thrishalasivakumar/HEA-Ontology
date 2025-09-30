@@ -1,0 +1,17 @@
+Table VI.,Calculated,enthalpy,and,entropy,of,"mixing,",average,melting,temperature,"Tm,",Unnamed: 0,atomic,radius
+"difference dr, and parameter X for the studied and earlier reported refractory HEAs",,,,,,,,,,,,,
+ID/Ref.,Composition,,Phase content,,,DHmix (kJ/mol),,DSmix (J/mol/K),,Tm (K),,dr (%),X
+A1,AlMo0.5NbTa0.5TiZr,,,2BCC,,,16.6,14.5,,2188,,4.70,1.92
+A2,AlNb1.5Ta0.5Ti1.5Zr0.5,,,BCC,,,16.1,12.5,,2121,,3.99,1.65
+A3,Al0.4Hf0.6NbTaTiZr,,,BCC,,,6.2,14.5,,2385,,4.25,5.58
+A4,Al0.3NbTaTi1.4Zr1.3,,,2BCC,,,4.0,12.6,,2360,,4.29,7.43
+A5 Al0.3NbTa0.8Ti1.4V0.2Zr1.3,,,,BCC,,,4.0,13.3,,2315,,4.80,7.80
+A6,Al0.5NbTa0.8Ti1.5V0.2Zr,,,2BCC,,,9.8,13.9,,2234,,4.81,3.18
+"1,2",MoNbTaW,,,BCC,,,6.6,11.5,,3158,,5.37,5.49
+"1,2",MoNbTaVW,,,BCC,,,4.7,13.4,,2963,,5.70,8.46
+"3,4",HfNbTaTiZr,,,BCC,,,2.7,13.4,,2523,,3.93,12.71
+5,CrMo0.5NbTa0.5TiZr,,2BCC+Laves,,,,5.0,14.5,,2418,,6.79,7.07
+"7,8",NbTiVZr,,,BCC,,,0.2,11.5,,2250,,6.13,148.21
+"7,8",CrNbTiZr,,BCC+Laves,,,,5.3,11.5,,2250,,7.13,4.94
+"7,8",CrNbTiVZr,,BCC+Laves,,,,4.7,13.4,,2236,,7.17,6.36
+"7,8",NbTiV2Zr,,,3BCC,,,1.1,13.4,,2237,,6.50,26.35

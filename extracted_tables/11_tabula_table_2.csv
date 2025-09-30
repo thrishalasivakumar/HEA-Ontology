@@ -1,0 +1,4 @@
+Alloy,Unnamed: 0,AlNbTiV,Unnamed: 1,Unnamed: 2,AlCr0.5NbTiV,Unnamed: 3,Unnamed: 4,AlCrNbTiV,Unnamed: 5,Unnamed: 6,AlCr1.5NbTiV,Unnamed: 7,Unnamed: 8
+"Temperature,",С,"sYS, MPa","sP, MPa","ε, %","sYS, MPa","sP, MPa","ε, %","sYS, MPa","sP, MPa","ε, %","sYS, MPa","sP, MPa","ε, %"
+22,,1000,1280,5.2,1300,1430,0.8,1550,1570,0.4,1700,1700,0
+600,,780,1005,12.5,1005,1045,2.5,1015,1060,1.5,1370,1480,0.8

@@ -1,0 +1,9 @@
+Element,C11,C12,C44,B,energy threshold value of 10 7 Hatree for the total energy differ-
+Si,156.2,62.11,76.21,89.77,ence between two consecutive SCF iteration steps.
+aSi,166.0,64.0,80.0,100.0,
+Diamond,1061.23,119.46,561.57,431.9,
+aDiamond,1076.0,125.0,576.0,442.0,4. Microstructure and supercell size
+Cu,149.68,123.56,87.24,136.4,
+aCu,168.4,121.4,75.4,140.0,"HEAs may be compositionally complex, however, high entropy"
+Ni,241.5,167.73,117.24,190.0,
+a Ni,246.5,147.3,124.7,180.0,of mixing tend to stabilize solid-solution phases [15]. The struc-

@@ -1,0 +1,26 @@
+Alloy,Unnamed: 0,Al,Hf,Nb,Ta,Ti,Zr
+,Designed composition,–,20.0,20.0,20.0,20.0,20.0
+,Actual composition,–,20.8,18.9,20.2,20.2,19.9
+HfNbTaTiZr (Al0),,,,,,,
+,Interdendrite,–,23.4,16.5,13.9,20.6,25.6
+,Dendrite,–,19.8,21.7,26.4,16.6,15.5
+,Designed composition,5.5,18.9,18.9,18.9,18.9,18.9
+,Actual composition,6.6,18.7,18.6,18.4,18.4,19.3
+Al0.3HfNbTaTiZr (Al03),,,,,,,
+,Interdendrite,5.8,20.9,16.1,12.8,20.2,24.2
+,Dendrite,2.6,18.8,20.3,24.7,16.8,16.8
+,Designed composition,9.0,18.2,18.2,18.2,18.2,18.2
+,Actual composition,9.4,18.0,17.6,17.6,18.3,19.1
+Al0.5HfNbTaTiZr (Al05),,,,,,,
+,Interdendrite,12.7,21.1,13.5,11.3,16.8,24.6
+,Dendrite,5.9,17.3,20.0,25.1,15.6,16.1
+,Designed composition,13.0,17.4,17.4,17.4,17.4,17.4
+,Actual composition,12.5,16.9,17.4,17.6,17.6,18.0
+Al0.75HfNbTaTiZr (Al075),,,,,,,
+,Interdendrite,15.2,19.6,11.7,9.7,17.1,26.7
+,Dendrite,7.8,14.9,21.9,26.4,14.7,14.3
+,Designed composition,16.5,16.7,16.7,16.7,16.7,16.7
+,Actual composition,16.2,16.4,16.9,16.4,17.4,16.6
+AlHfNbTaTiZr (Al1),,,,,,,
+,Interdendrite,19.6,19.8,12.0,9.0,14.8,24.8
+,Dendrite,6.8,15.9,22.9,28.5,14.4,11.5
