@@ -1,0 +1,19 @@
+Metal,Unnamed: 0,Al Hf Nb,Unnamed: 1,Ta,Unnamed: 2,Ti,Zr
+"a, Ã",,3.302 3.559 3.301,,3.303,,3.276,3.582
+"2Hv, kg/mm",,167 180 135,,89,,99,92
+"Tm, K",,933 2506 2750,,3290,,1941,2128
+"r, Ã",,1.430 1.541 1.429,,1.430,,1.418,1.551
+"q 3, g/cm",,2.70 13.31 8.57,,16.69,,4.51,6.52
+,Room temp.,FCC HCP BCC,,BCC,,HCP,HCP
+Crystal structure,,,,,,,
+,High temp.,FCC BCC BCC,,BCC,,BCC,BCC
+Alloy,Theor. lattice constant,Exper. lattice Theor. density,,Exper. density,,Theor. hardness,Exper.
+,"3(amix, Ã)","constant (a, Ã) ( q mix, g/cm 3 )",,"(q, g/cm )",,(Hvmix),hardness (Hv)
+,Designed Analyzed,Designed Analyzed,,,,Designed Analyzed,
+,com. com.,com. com.,,,,com. com.,
+HfNbTaTiZr,3.404 Â± 0.001 3.41 Â± 0.01,3.414 Â± 0.001 9.89 Â± 0.01 9.96 Â± 0.01,,9.72 Â± 0.04,,119 Â± 0.5 119 Â± 0.5,295 Â± 3
+Al0.3HfNbTaTiZr,3.398 Â± 0.001 3.40 Â± 0.01,3.404 Â± 0.001 9.39 Â± 0.01 9.48 Â± 0.01,,9.53 Â± 0.02,,113 Â± 0.5 112 Â± 0.8,353 Â± 3
+Al0.5HfNbTaTiZr,3.395 Â± 0.001 3.40 Â± 0.01,3.391 Â± 0.001 9.25 Â± 0.01 9.25 Â± 0.01,,9.34 Â± 0.01,,109 Â± 0.5 109 Â± 0.8,396 Â± 7
+Al0.75HfNbTaTiZr,3.391 Â± 0.001 3.39 Â± 0.01,3.372 Â± 0.001 9.02 Â± 0.01 9.10 Â± 0.01,,9.27 Â± 0.01,,106 Â± 0.5 106 Â± 0.8,427 Â± 6
+Al1.0HfNbTaTiZr,3.387 Â± 0.001 3.38 Â± 0.01,"3.361 Â± 0.001 (Nb, Ta-rich) 8.56 Â± 0.01 8.84 Â± 0.01",,8.91 Â± 0.02,,102 Â± 0.5 102 Â± 0.8,441 Â± 3
+,,"3.292 Â± 0.001 (Al, Hf, Zr-rich)",,,,,

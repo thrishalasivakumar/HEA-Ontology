@@ -1,0 +1,1002 @@
+[
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 0,
+    "text": "this work explores the mechanical properties of high entropy alloys (heas) and complex concentrated alloys (ccas) by comparing them with commercially available engineering alloys including industry-standard aerospace alloys. to reach this goal we have developed a materials database covering the main mechanical properties of heas and ccas from the published literature. the database is used to represent various property spaces enabling an assessment of their performance for light weight struc-tures and high-t"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 1,
+    "text": "erformance for light weight struc-tures and high-temperature structural applications. in addition, we illustrate the effects of alloying and ofspeci ﬁc elements on the room temperature mechanical properties of heas and ccas. with densities between titanium alloys and steels or nickel alloys, the best ccas exceed commercial alloys in uniaxialloading and beam bending at room temperature. where use temperature or cost excludes commercialalloys based on mg, al or ti, the best ccas also offer attractive speci ﬁc"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 2,
+    "text": "r ti, the best ccas also offer attractive speci ﬁc yield strength in panel bending and speci ﬁc stiffness for all loading conditions at room temperature. many ccas have superior structural properties at elevated temperatures. 2017 acta materialia inc. published by elsevier ltd. all rights reserved. are divided into two sections. in the ﬁrst one we show a panoramic view of the world of ccas, and illustrate how they compare with commercial structural alloys."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 3,
+    "text": "ow they compare with commercial structural alloys. in the second part, we explore a closer view of the effects of composition onmechanical properties. we rely on the notion of material-property spaces and materials indices as de ﬁned by m. ashby 72 . 2. results and discussion 2.1. ccas: a bird eyes 2.1.1. materials network to organize the world of ccas into families, we represent 110 alloy compositions reported in the literature as a network ( fig. 2 )."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 4,
+    "text": "eported in the literature as a network ( fig. 2 ). as a social network analysis maps relationships between people, this alloy network analysis (ana) visually shows relationships be- tween the alloys. each node is a unique alloy, and a line linking two nodes indicates the sharing of at least one common element. the strength of a link is proportional to the number of elements shared between two nodes. modularity 73 detects alloy families, de ﬁned fig. 1."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 5,
+    "text": "ularity 73 detects alloy families, de ﬁned fig. 1. a schematic displaying the effect of con ﬁgurational entropy on the stabilization of single-phase solid solution around the equiatomic composition, where x iis the molar fraction of component i, n the number of components in equiatomic proportion, g the gibbs free energy of a phase t (ref, cnf and e stand for reference, conﬁ gurational and excess, respectively)."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 6,
+    "text": "erence, conﬁ gurational and excess, respectively). in the resulting ternary system calculated from the association of three binaries with a miscibility gap, single solid solution phases are displayed in blue, while green and white denote binary and ternary phase ﬁelds.dhimrepresents the enthalpy of formation of intermetallic compounds. according 4 , 50 of intermetallics have dhimabove 10 kj mol. it appears that con ﬁgurational entropy can compete with enthalpy at high temperature."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 7,
+    "text": "opy can compete with enthalpy at high temperature. finally, the distinguishing feature of the alloying concept behind heas and ccas that is the exploration of the vast interior region of the composition space is illustrated in contrast with the classical design strategy that focuses on the peripheral regions of phase diagrams. (for interpretation of the references to colour in this ﬁgure legend, the reader is referred to the web version of this article.)s. gorsse et al."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 8,
+    "text": "the web version of this article.)s. gorsse et al. acta materialia 135 (2017) 177 e187 178 as groups of densely interconnected nodes (alloys) that share many common elements and have sparser connections with the rest of the network. the spatialization of nodes is obtained using the forceatlas2 algorithm implemented in the gephi software 74 ,i n which nodes repulse each other while links act as springs attractingthe nodes they connect. fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 9,
+    "text": "as springs attractingthe nodes they connect. fig. 2 shows that ccas cluster in ﬁve different families denoted by colored bubbles: 3d transitions metalccas, refractory metal ccas, light metal ccas, cca brasses and bronzes, and 4f transition metal (lanthanide) ccas. these are the same alloy families identi ﬁed earlier by a more subjective analysis 4 . ccas containing b, c, n or o are not included in this evaluation, nor are ccas based on precious metals."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 10,
+    "text": "evaluation, nor are ccas based on precious metals. 3d transition metal ccas share four common elements with refractory metal ccas (al, ti, v, cr) and with cca brasses and bronzes (al, mn, ni, cu), and so these families overlap in fig. 2 . it can also be seen that cca brasses and bronzes can be considered as a small sub-family of 3d transitionmetal ccas that contain the additional elements of sn and zn. other pairs of families share fewer elements and so their bubbles in fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 11,
+    "text": "share fewer elements and so their bubbles in fig. 2 do not overlap, but links are present showing some connec- tion between these pairs of families. in the extreme, the 4f transi-tion metal alloy family (lanthanides) shares no elements with any of the other four alloy families, so the 4f family bubble is totally isolated from the others (no overlap and no links). based on this network analysis, we have developed a material database with a tree-like structure."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 12,
+    "text": "ed a material database with a tree-like structure. the universe of ccas contains the 5 families found from the ana, plus ceramic ccas (oxides, borides, carbides, and nitrides). each family encompasses two or more classes, each characterized by a unique formula (e.g. al x- cocrfeni), and each class encloses members having the same ele-ments but with different proportions. each member (alloy) is characterized by a set of properties and a listing of these propertiesmakes up a record for that material."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 13,
+    "text": "ese propertiesmakes up a record for that material. the database contains a total of 325 alloys with their mechanical and physical properties. 2.1.2. how do ccas ﬁll the gaps in room-temperature material- property spaces? here we display a series of charts to compare ccas with com- mercial structural alloys (mg-, al-, ti-, fe- and ni-based alloys and refractory alloys) to illustrate how they compete for structuralapplications. fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 14,
+    "text": "how they compete for structuralapplications. fig. 3 shows the materials property space where the room temperature yield strength is plotted against density usinglogarithmic scales. individual alloys (shown as open and closed circles) are enclosed in large bubbles that represent alloy families. the 3d transition metal family of ccas is shown by teal-colored bubbles, refractory metal ccas are shown by yellow bubbles and light metal ccas are shown by orange bubbles."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 15,
+    "text": "and light metal ccas are shown by orange bubbles. individual classes of alloys within these two alloy families are also shown with small fig. 2. alloy network analysis (ana) of 110 equiatomic ccas. each node is a unique alloy and a line connecting two nodes indicates sharing of one or more common element. nodes (alloys) that often share many elements are spaced closely together into speci ﬁc alloy families. see text for additional description of this plotting method. fig. 3."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 16,
+    "text": "ional description of this plotting method. fig. 3. materials property space for room temperature yield strength vs density of conventional metal alloys and ccas. 3d transition metal ccas are shown by teal- colored bubbles, refractory metal ccas are shown by yellow bubbles and light metalccas are shown by orange bubbles. the dashed lines give performance indices for uniaxial loading (slope, s ¼1), beam bending (s ¼3 2) and panel bending (s ¼2). see the text for additional discussion of this plot."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 17,
+    "text": "e the text for additional discussion of this plot. this chart was made with the ces edupack database, level 3 aerospace edition and the cca database from the presentwork. it displays data for about 1220 commercial and 120 multi-principle elementalloys. (for interpretation of the references to colour in this ﬁgure legend, the reader is referred to the web version of this article.)s. gorsse et al. acta materialia 135 (2017) 177 e187 179 circles (see fig. 5 )."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 18,
+    "text": "lia 135 (2017) 177 e187 179 circles (see fig. 5 ). each family occupies a particular area of property space. the dashed lines are guidelines for materials selection, and represent the performance index for three different loading con- ditions: uniaxial loading (slope, s ¼1, corresponding to the material index sy rwhere syandrare the yield strength and the density, respectively); beam bending (s ¼3 2 for s2 3 y r); and panel bending (s¼2 for s1 2 y r) 72 ."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 19,
+    "text": "3 y r); and panel bending (s¼2 for s1 2 y r) 72 . materials above a performance index line have higher values of that performance index than those below it, so that lighter and stronger structures can be made from alloys above the line. the relative merits of the new alloys being evaluated depend not only on the properties of each alloy but also on the loading conditions, so that comparing materials classes with different performance index lines can give different results. each line in fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 20,
+    "text": "ines can give different results. each line in fig. 3 is positioned vertically until it contacts the uppermost part of the last commercial alloy family bubble, so that essentiallyall of the data are below each line. in this way, the best alloys for a given performance index can be easily illustrated: at room tem- perature, steel is the best among other conventional alloy families for uniaxial tension whereas magnesium alloys are the best com- mercial alloys for beam and panel bending."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 21,
+    "text": "st com- mercial alloys for beam and panel bending. the three performance indices considered here cover the full range of responses (fromshallowest to steepest performance index lines) for a broader range of loading conditions 72 . 3d transition metal and refractory metal ccas overlap with steels and ni alloys in room temperature yield strength edensity space, especially below the yield strength, sy, of about 2000 mpa."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 22,
+    "text": "y below the yield strength, sy, of about 2000 mpa. however, both 3d transition metal and refractory metal ccas also begin to ﬁll the gap between steels and ti alloys, offering new materials design options. in terms of the speci ﬁc yield strength performance index, the room temperature properties of 3d tran- sition metal ccas are marginally better than the best steels in uniaxial loading (s ¼1), and so are better than any of the con- ventional alloys."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 23,
+    "text": "are better than any of the con- ventional alloys. 3d transition metal ccas are also essentiallyequivalent to the best mg alloys in beam bending (s ¼3 2). panel bending (s ¼2) places a premium on low density, and so conven- tional alloys based on mg, al and ti all signi ﬁcantly out-perform 3d transition metal and refractory ccas in this loading condition. thus,the currently available 3d transition metal ccas do not compete with commercial alloys in panel bending speci ﬁc strength at room temperature."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 24,
+    "text": "nel bending speci ﬁc strength at room temperature. however, room temperature speci ﬁc properties are only one design criterion, in many cases alloys must also perform at elevated temperatures and must meet stringent cost requirements. in applications where the maximum use temperature may elimi- nate alloys based on al and mg, and where cost requirements may remove ti alloys from consideration, the 3d transition metal ccas emerge as an attractive new class of materials that may compete with conventional stee"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 25,
+    "text": "materials that may compete with conventional steels and nickel alloys. of course, to successfully compete, the 3d transition metal ccas must be further character- ized and developed to possess all properties required for structural materials, including fracture-resistant properties such as tensile ductility and mode i fracture toughness. these properties need to be characterized in the 3d transition metal ccas with the highest values of room temperature speci ﬁc yield strength to further evaluate their pot"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 26,
+    "text": "ci ﬁc yield strength to further evaluate their potential as an attractive option for structural ma-terials. refractory metal ccas do not compete with the best com- mercial alloys for any of the three room temperature loadingconditions considered here. their response at elevated tempera- tures is considered in section 2.1.3 . however, most of refractory metal ccas outperform conventional refractory alloys by all threeperformance indexes."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 27,
+    "text": "refractory alloys by all threeperformance indexes. moreover, almost all of them have consid- erably lower density, than conventional refractory alloys, which is comparable with the density of steels and ni alloys, as well as 3d transition metal ccas. light metal ccas span the gap between conventional al and ti alloys. this mimics a major feature displayed by 3d transition metaland refractory metal ccas, which ﬁll the speci ﬁc properties gap between conventional steels, titanium alloys and nickel alloys."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 28,
+    "text": "ntional steels, titanium alloys and nickel alloys.alkaline earth and alkali metals give the nine lowest density metallic elements, however they are either toxic (be) or extremely reactive. of these, only mg is suitable as an alloy base element, since it is not toxic and it forms a passivating layer that allows it to resist catastrophic reaction with air and water. the next lowest density metal is aluminum, which is also a common alloy base element."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 29,
+    "text": "uminum, which is also a common alloy base element. the issues of reactivity and toxicity limit the number of light metal el- ements suitable for structural alloys, and so light metal ccas have densities that are higher than aluminum alloys. however, alloying extremely reactive metals such as ca, even with other reactive metals such as mg, zn and al, can signi ﬁcantly reduce catastrophic environmental attack and can even produce alloys with protectiveoxide reaction products 75 ."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 30,
+    "text": "alloys with protectiveoxide reaction products 75 . thus, alkaline earth and alkali metal elements may still show potential as principal alloy elements inlight metal ccas. comparison of room temperature young s modulus edensity space is shown in fig. 4 a. in this material property space, ccas more clearly ﬁll the space between steels and ti alloys. the very best 3d transition metal cca is nominally equivalent to the best commer-cial alloys (al alloys, steels, ni alloys, refractory alloys), but is signiﬁcantl"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 31,
+    "text": "ni alloys, refractory alloys), but is signiﬁcantly poorer than the best commercial structural alloys in beam and panel bending, especially mg-based, al-based and ti-based alloys. as for speci ﬁc young s modulus, 3d transition metal ccas are better than conventional alloys when application tem-per ature and cost may eliminate mg, al and ti based alloys. again, refractory metal ccas do not compete with the best commercialalloys in speci ﬁc stiffness at room temperature. fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 32,
+    "text": "ys in speci ﬁc stiffness at room temperature. fig. 4 b shows room temperature yield strength and young s modulus. the shading on the bottom left shows the theoretical strength ( sy¼e 20) delimiting the boundary of the inaccessible region of the plot. ccas lie in the broad range populated by con-ventional alloys. however, rccas are located at the upper edge, approaching more closely the theoretical strength limit than other ccas and conventional alloys."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 33,
+    "text": "gth limit than other ccas and conventional alloys. here we give a more detailed comparison of 3d transition metal ccas with competing commercial alloys. from fig. 3 , a small number of 3d transition metal ccas are slightly better than the beststeels when considering speci ﬁc yield strength in uniaxial loading, and a larger number of 3d transition metal ccas out-compete thebest steels in beam and panel bending. the speci ﬁc alloy classes of the 3d transition metal ccas are shown in detail in fig. 5 a."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 34,
+    "text": "sition metal ccas are shown in detail in fig. 5 a. steels with sy c212000 mpa are typically maraging steels. these are highly alloyed fe-ni-co-mo alloys. in addition to very high strengths,these alloys also have tensile elongations c216 , fracture toughness values greater than 30 mpa m 1 2and charpy v-notch impact en- ergies greater than 20 j. the fatigue properties and stress corrosion cracking resistance of maraging steels are much better than other ultra-high strength steels."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 35,
+    "text": "much better than other ultra-high strength steels. further, maraging steels can be hot- worked and cold-worked by conventional techniques, they can be machined by all conventional methods when in the solution- annealed or age-hardened condition, and can be joined using all conventional welding methods. however, maraging steels are much more expensive than standard steels and their availability is limited due to extra care in processing that is needed to keep im-purities such as c, mn, s and p to a minimum."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 36,
+    "text": "p im-purities such as c, mn, s and p to a minimum. these alloys must also be heat treated to produce the desired properties. to successfully compete with maraging steels at room temperature, candidate 3d transition metal ccas must be developed with a similar balance of mechanical properties. in addition to speci ﬁc yield strength considered here, other properties such as tensile ductility, mode ifracture toughness, fatigue and impact resistance must also be demonstrated."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 37,
+    "text": "e and impact resistance must also be demonstrated. further, the ability to melt, form, machine and join candidate ccas needs to be established. finally, cost and availabilitys. gorsse et al. acta materialia 135 (2017) 177 e187 180 are major factors that need to be considered. comparisons between 3d transition metal ccas, stainless steels and commercial ni alloys is suggested by the common elements in these alloy families. commercial stainless steels all have fe, cr and ni as major elements."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 38,
+    "text": "s steels all have fe, cr and ni as major elements. other elements often used at low levels (typically 5 wt. ) in stainless steels include al, cu, nb and ti (for precipitation hardening); nb, ta and ti (for reduced sensitization);mo (for pitting resistance); and mn and n (for improved strength). stainless steels also typically have controlled amounts of c (0.03e1.0 wt. ) and si (0.5e 4.5 wt. ). ni-alloys often have co (0e45 wt. ), cr (20 e80 wt. ), cu (0 e25 wt. ), fe (0 e60 wt. )and or mo (0 e30 wt."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 39,
+    "text": "(0 e25 wt. ), fe (0 e60 wt. )and or mo (0 e30 wt. ) as major constituents and lower levels of al, mn, nb, si, ti and or v. by comparison, the 3d transition metal ccas with the highest speci ﬁc yield strengths all have cr, fe and ni as major elements, all but one have al, and all but one have co(fig. 5 b and c). other elements used infrequently include c, cu, nb, mn, mo, si, ti or v. stated differently, ccas exhibiting the bestspeci ﬁc yield strengths belong to the alcocrfeni(x) class of alloys, with x ¼c,"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 40,
+    "text": "to the alcocrfeni(x) class of alloys, with x ¼c, cu, nb, mn, mo, si, ti or v (al is absent in one of these alloy classes, and co is absent in another). the elemental overlap between 3d transition metal ccas and stainless steels or ni alloys is remarkable. a performance index line for uniaxial loading (slope, s ¼1) is shown in fig. 5 b and c. nearly two dozen 3d transition metal ccas have better room temperature speci ﬁc yield strength in uniaxial loading relative to stainless steels ( fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 41,
+    "text": "iaxial loading relative to stainless steels ( fig. 5 b) and nearly three dozen exceed commercial ni alloys ( fig. 5 c). even more 3d transition metal ccas out-compete stainless steels or ni alloys in beam or plate bending. in some cases, the potential improvements are sig- niﬁcant. however, the speci ﬁc yield strengths in all of the 3d transition metal ccas above the s ¼1 performance index in these comparisons are derived from hardness values or are obtained fromcompressive loading."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 42,
+    "text": "ss values or are obtained fromcompressive loading. a recent comparison of stainless steels and 3d transition metal ccas tested in tension concluded that these two families are essentially equivalent in tensile yield strength, ultimate tensile strength and tensile ductility as a function of temperature 4 . density was not considered in this earlier assessment. these high cca speci ﬁc yield strengths can be related to their microstructures."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 43,
+    "text": "strengths can be related to their microstructures. a recent cca review gives 18 different alloy microstructure reports from 15 different sources for equiatomic alcocrfeni (see ref. 4 , supplementary information). the as-cast microstructure is most often reported to be bcc (6 reports) orbccþb2 (5 reports), but is also reported to be b2 (3 reports), fccþb2 (1 report) or l1 2þb2 (1 report). here, intermetallic compounds (im) are labeled using strukturbericht notation ethe b2 structure has the cp2 pearson symbo"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 44,
+    "text": "tation ethe b2 structure has the cp2 pearson symbol (prototype cscl) and in thepresent alloys is most likely associated with the nial phase. the l1 2 structure is given as cp4 (aucu 3) and is typically associated with ni3al. given the dif ﬁculty in identifying im phases using x-ray diffraction alone 4 , it is likely that the b2 phase is a major microstructural constituent in alcocrfeni. only two studies char- acterize alcocrfeni in the annealed condition, and both report an fccþb2 microstructure."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 45,
+    "text": "ndition, and both report an fccþb2 microstructure. the addition of mo to alcocrfeni in- troduces the sphase (d8 b, tp30, s-crfe), nb produces the hexag- onal laves phase (c14, hp12, mgzn 2), si produces an unidenti ﬁed im, and ti produces niti 2(cf96). equimolar alcrfemoni has a b2þsmicrostructure. see ref. 4 for additional details regarding the microstructural assessment of these alloys. thus, the ccas thatout-compete steels, stainless steels and ni alloys in speci ﬁc yield strength at room temperature hav"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 46,
+    "text": "in speci ﬁc yield strength at room temperature have microstructures that are likelyto contain signi ﬁcant volume fractions of one or more im phases. by comparison, the commercial alloys considered here have no imphases (with the exception of pearlitic steels, which have the metastable ceramic, fe 3c, as a major microstructural constituent), or have them only as a minor microstructural constituent. further,these cca microstructures are likely to be in an unstable condition, as shown by the transformation to"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 47,
+    "text": "able condition, as shown by the transformation to fcc þb2 upon annealing. the high concentrations of alloy elements in ccas are likely to produce these important microstructural differences. al, nb, si andti are minor additions in the commercial alloys considered here, usually 2 wt. each, almost never 5 wt. each, and the total of alþti is 8 wt. except for 2 alloys. however, in the ccas considered here these elements have much higher concentrations (al up to 14 wt. , nb up to 27 wt. , si up to 10 wt."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 48,
+    "text": "l up to 14 wt. , nb up to 27 wt. , si up to 10 wt. and ti up to 16 wt. ). the fracture-related properties (tensile ductility, fracture toughness, charpy impact) have not been widely measured for fig. 4. (a) materials property space for room temperature young s modulus vs density of conventional metal alloys and ccas. 3d transition metal ccas are shown by teal- colored bubbles and refractory metal ccas are shown by yellow bubbles."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 49,
+    "text": "refractory metal ccas are shown by yellow bubbles. thedashed lines give performance indices for uniaxial tension (slope, s ¼1), beam bending (s¼2) and panel bending (s ¼3). see the text for additional discussion of this plot. this chart was made with the ces edupack database, level 3 aerospace edition and the ccadatabase from the present work. it displays data for about 1220 commercial and 115 multi-principle element alloys."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 50,
+    "text": "commercial and 115 multi-principle element alloys. (b) room temperature yield strength plotted against young s modulus for conventional metal alloys and ccas. the contour (dashed line)shows the ratio of the yield strength over the young s modulus. (for interpretation ofthe references to colour in this ﬁgure legend, the reader is referred to the web version of this article.)s. gorsse et al. acta materialia 135 (2017) 177 e187 181 these ccas."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 51,
+    "text": "cta materialia 135 (2017) 177 e187 181 these ccas. microstructures with signi ﬁcant im constituents typi- cally have poor fracture properties, especially for the im phases found in the alcocrfeni(x) class of alloys, and so it s tempting to assume that the ccas considered here will have poor fracture properties. however, the size, morphology, distribution and vol- ume fraction of the im phase has a profound in ﬂuence on fracture properties, and very few cca studies have attempted to controlthese features."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 52,
+    "text": "a studies have attempted to controlthese features. it is also possible that the compositional complexity of im phases in ccas may produce ductile im phases. binary b2 phases often deform by 100 dislocations and thus have only 3 independent slip systems 76 . however, some b2 phases, such as feal, deform by 111 slip 77 and can provide the 5 independent slip systems needed for good fracture properties. ccas have moreelements than the b2 structure has sublattices, and so signi ﬁcant chemical mixing on b2 sub-la"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 53,
+    "text": "s, and so signi ﬁcant chemical mixing on b2 sub-lattices is likely to occur in alcocrfe-ni(x) ccas. it is possible that this elemental mixing may alter the intrinsic slip behavior of the b2 phase. careful deformation studies of the b2 phase in ccas have not been reported, but are recom- mended for future studies. fig. 5 d shows the room-temperature speci ﬁc yield strength as a function of young s modulus for different commercial alloys andccas."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 54,
+    "text": "s modulus for different commercial alloys andccas. the young s modulus of light metal ccas is higher than that of mg alloys, but it does not exceeds the young s modulus of al alloys. the speci ﬁc strength of the current light metal ccas is similar to that of the strongest al and mg alloys. many currentlyreported 3d tm ccas have the same young s modulus range but much higher speci ﬁc strength values than ni-based commercial alloys."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 55,
+    "text": "c strength values than ni-based commercial alloys. the speci ﬁc yield strength of 3d tm ccas, which young s modulus is below 200 e250 gpa, is also noticeably higher than that of steels with similar young s modulus. however, no 3d tmccas have yet been reported with e 250 gpa. fig. 5 d also uncover attractive combination of the properties of currently reported re-fractory metal ccas. namely, almost all these ccas have the speci ﬁc strength values, which are noticeably higher than those for com-mercial refract"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 56,
+    "text": "ticeably higher than those for com-mercial refractory alloys. by the speci ﬁc strength, at similar or better young s modulus values, rccas can compete with ti alloys,ni alloys, and even steels (at e 170 gpa). this analysis clear il- lustrates that the ccas concept opens up possibility for discoveringnew alloy families with considerably improved combinations of the room temperature properties relative to the conventional com- mercial alloys. 2.1.3."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 57,
+    "text": "ve to the conventional com- mercial alloys. 2.1.3. material-property space for high temperature ccas the temperature dependence of syhas been evaluated in the literature for some ccas. the results are compiled in a modi ﬁed yield strength edensity plot ( fig. 6 a and b). each alloy member is shown by a vertical bar at the appropriate density for that alloy. the height of each bar shows the range in yield strength for that alloy, and individual data points within a bar show the yield strengths measured at di"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 58,
+    "text": "thin a bar show the yield strengths measured at different temperatures. not all alloys are characterized at the same temperatures, and so a direct comparison between alloys can be dif ﬁcult. to solve this, we draw a line connecting the fig. 5. (a) detailed illustration of 3d transition metal cca alloy classes in room tem- perature yield strength vs density property space. 76 alloys are shown. (b) comparison of 3d transition metal cca alloy classes with three major classes of commercialstainless steels."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 59,
+    "text": "three major classes of commercialstainless steels. data for 136 stainless steel alloys are shown. (c) comparison of 3dtransition metal cca alloy classes with selected classes of commercial nickel alloys. data for 119 ni alloys are included. individual alloys are shown by open and closed circles, and alloy classes are enclosed in bubbles. in (b,c), 3d transition metal ccasabove the performance index line for uniaxial tension (slope, s ¼1) are shown in color, whereas those below the line are shown in gray."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 60,
+    "text": "r, whereas those below the line are shown in gray. this chart was made with the cesedupack database, level 3 aerospace edition and the cca database from the presentwork. (d) speciﬁ c yield strength versus young s modulus for commercial alloys and different family ccas. (for interpretation of the references to colour in this ﬁgure legend, the reader is referred to the web version of this article.)s. gorsse et al. acta materialia 135 (2017) 177 e187 182 yield strengths for each cca at 800 c14c(fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 61,
+    "text": "182 yield strengths for each cca at 800 c14c(fig. 6 a) and at 1000 c14c (fig. 6 b). ni alloys (including precipitation-hardened superalloys) at 800 c14c are superimposed on fig. 6 a, and a performance index line shows the highest value of speci ﬁc yield strength for ni alloys. ccas above this performance index line exhibit higher speci ﬁc yield strength at 800 c14c than the best ni alloys at the same temperature. fig. 6 b shows the same property space at 1000 c14c and fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 62,
+    "text": "hows the same property space at 1000 c14c and fig. 6 c shows only ccas for which the yield strength at 1000 c14c was reported. as expected, sydecreases with increasing temperature. at 800 c14c, almost half of the refractory ccas have higher performance indexes than ni alloys. at 1000 c14c, even more ccas out-perform commer- cial ni alloys. these charts show the potential of refractory metalccas for high temperature application where high strength eto- density ratios (i.e."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 63,
+    "text": "tion where high strength eto- density ratios (i.e. high speci ﬁc strength) are required. in addition to tensile ductility, comparisons of oxidation and creep resistance are needed to better evaluate the potential of these ccas toward high temperature applications. comparing the fraction of the ab- solute melting temperature was not pursued in this work, since the melting temperature is known only for a small number of the ccas infig. 6 ."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 64,
+    "text": "own only for a small number of the ccas infig. 6 . while the melting temperature can be calculated, the expected errors in the predicted melting temperatures are too large to make this comparison useful. 2.2. composition-properties 2.2.1. effect of the number of elements here we evaluate the effect of alloying on the room temperature speci ﬁc yield strength of conventional alloys ( fig. 7 a) and ccas (fig. 7 b)."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 65,
+    "text": "nventional alloys ( fig. 7 a) and ccas (fig. 7 b). conventional alloying is broadly characterized by rela- tively small concentrations of alloying elements, such that the base metal dominates in all alloys. for example, in fig. 7 a fe alloys (commercial purity iron, microalloyed and high strength steels, lowand medium steels, and carbon steels) have at least 80 at. of the base element, mg alloys have at least 85 at. of the base metal, al alloys have a minimum of 80 at."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 66,
+    "text": "the base metal, al alloys have a minimum of 80 at. for al and titanium alloys are at least 90 at. ti. however, the number of alloying elements in fig. 7 a covers a broad range, and varies from 0 to 7. low alloying con-centrations can have a potent strengthening effect by using all classical strengthening mechanisms (solid solution hardening, grain re ﬁnement, work-hardening and precipitation- strengthening). however, only marginal density changes are ex-pected based on the relatively low alloying concentrat"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 67,
+    "text": "ed based on the relatively low alloying concentrations. thus, conventional alloying of common base elements signi ﬁcantly in- creases the room temperature yield strength but barely changes the alloy density, giving vertical trajectories in speci ﬁc yield strength starting from the base elements. this trend is not surprising, sinceconventional alloys have been developed to increase the strength as much as possible with as little alloying addition as necessary."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 68,
+    "text": "ble with as little alloying addition as necessary. further, low density is desired for many applications, especially for alloys based on al, mg and ti, so low density elemental additions are more likely to be used in commercial alloys than high density elements that give similar strength increases. this contrasts with cca alloy trends ( fig. 7 b). here, the alloy strategy is de ﬁned by the combination of nprinciple elements that, by de ﬁnition, each have signi ﬁcant concentrations. the alloy fig. 6."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 69,
+    "text": "have signi ﬁcant concentrations. the alloy fig. 6. materials property space for yield strength vs density as a function of the temperature. individual ccas are shown with vertical bars that provide alloy proper- ties at a different temperatures. the red line connects yield strength values of ccas at800 c14c in (a) and 1000 c14c in (b). in (c) only the data at 1000 c14c are displayed. data for15 nickel alloys at 800 c14c and 5 at 1000 c14c are shown for comparison, they include ni- cr rene 41, ni-cr waspaloy"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 70,
+    "text": "rison, they include ni- cr rene 41, ni-cr waspaloy, ni-cr inconel 718, ni-cr inconel x-750, ni-cr inconel706, ni-cr inconel 600, ni-cr inconel 625, ni-cr alloy inconel 754, ni-cr alloyhastelloy x, ni-co superalloy l605, ni-co superalloy hs 188, ni-fe alloy haynes hr-110, and ni-fe superalloy n-155. cca above the performance index line for uniaxialtension (slope, s ¼1) display their label above the line. this chart was made with the ces edupack database, level 3 aerospace edition and the cca database from th"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 71,
+    "text": "l 3 aerospace edition and the cca database from thepresent work. (for interpretation of the references to colour in this ﬁgure legend, the reader is referred to the web version of this article.)s. gorsse et al. acta materialia 135 (2017) 177 e187 183 density is thus likely to trend toward average values 78,79 .fig. 7 b shows that the density range is largest for the pure metallic ele- ments ( n¼1) from li (534 kg m3) to w (1930 kg m3), and continually decreases as nincreases."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 72,
+    "text": "0 kg m3), and continually decreases as nincreases. the density limits also show a systematic averaging trend, so that the minimum and maximumdensities for n¼6þare contained within the minimum and maximum densities for n¼4e5, which are contained within the n¼2e3 dataset (from 1770 to 20100 kg m 3for the commercial alloys mg-12li and w-50re, respectively), which are containedwithin n¼1. the overall density for each dataset trends towardhigher values as nincreases, but always remains within the range exhibited"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 73,
+    "text": "ses, but always remains within the range exhibited by the pure elements. there is no signi ﬁcant difference in the mid-point densities for the n¼4e5 and n¼6þdatasets. these bubbles are centered on a density near 7700 kg m c03(7.7 g cm3), which is the average density of all metallic elements excluding noble metals and actinides that are not included in this dataset. it s more dif ﬁcult to anticipate trends for yield strength as a function of n. as with density, fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 74,
+    "text": "strength as a function of n. as with density, fig. 7 b shows that the range in room temperature yield strengths decreases and the center of gravity ofeach bubble increases with increasing n. however, the maximum yield strength increases with increasing n, while the maximum density decreases with increasing n. in fact, ccas with n¼2e3 have speci ﬁc room temperature yield strengths higher than any pure element with equivalent density, ccas with n¼4e5h a v e speci ﬁc yield strengths higher than any with n¼2e3"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 75,
+    "text": "eci ﬁc yield strengths higher than any with n¼2e3 at equivalent density, and alloys with n¼6þprinciple elements have speci ﬁc yield strengths higher than any alloy with n 6 at the same density. this trend reﬂ ects the non-additive nature of strengthening. 2.2.2. effect of given elements (al, cu, cr ) in different structural property spaces and phases the effect of al on the properties and underlying phases of the analyzed ccas show clear trends."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 76,
+    "text": "ing phases of the analyzed ccas show clear trends. adding al decreases density and can increase the room temperature yield strength ( fig. 8 a). al ad- ditions progressively transform austenitic microstructures of 3d tmccas to duplex (fcc þbcc) and to bcc þim alloys ( fig. 8 b). micro- structures listed as bcc may also contain the b2 intermetallic phase.these trends have recently been discussed in more detail 4 . fig."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 77,
+    "text": "ve recently been discussed in more detail 4 . fig. 9 illustrates graphically the in ﬂuence of principal element additions on the room temperature speci ﬁc yield strength ( fig. 9 a) and yield strength vs. tensile ductility ( fig. 9 b). using ni as an arbitrary starting point in the lower-right corner of fig. 9 a, sequential additions of co, fe, co þfe, co þfeþmn, co þmn, coþcr and co þcrþfe generally increase the yield strength and decrease density."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 78,
+    "text": "increase the yield strength and decrease density. the 5-element cocrfemnni alloy has the lowestdensity in the (cocrfemnni) class of alloys, but the strength is not as high as other alloys in this class. v additions increase strength signiﬁcantly and decrease density only slightly, while al additions progressively increase strength and decrease density. the effects ofmo, nb and si on alcocrfeni are also shown in fig. 9 a. all three elements increase the strength, but only si decreases the density."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 79,
+    "text": "e the strength, but only si decreases the density. the increasing strength in the (cocrfemnni) class, as elements are progressively added to ni, gives an overall trend of increasingductility, and the cocrfemnni alloy has the highest ductility in this class ( fig. 9 b). the origins of this behavior have been discussed elsewhere, and include the introduction of extensive nano-twinning 80 . in all other cases shown in fig. 9 b, additions of al, mo, nb, si or v increase the strength but decrease ductility."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 80,
+    "text": "or v increase the strength but decrease ductility. in eachof these cases, increasing concentrations of al, mo, nb, si and v introduce increasing volume fractions of intermetallic phases (see supplemental information, 4 ). adding al transforms the fcc cocrfemnni alloy to bcc þfccþb2 and then to bcc þb2. increasing v in cocrfemnni(v) introduces the sphase (d8 b, tp30, crfe pro- totype). increasing mo in alcocrfe(mo)ni of si in alcocrfeni(si)introduces an im phase to the bcc or bcc þb2 alcocrfeni alloy."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 81,
+    "text": "n im phase to the bcc or bcc þb2 alcocrfeni alloy. nb introduces the c14 laves phase to alcocrfe(nb)ni. 2.3. future directions for material-property databases development a detailed description of the balance of properties exhibited by maraging steels was given earlier in this manuscript to emphasize that a single performance index is inadequate to effectively compare different classes of alloys. indeed, materials selection in- volves trade-offs between coupled multiple objectives de ﬁning several indices a"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 82,
+    "text": "led multiple objectives de ﬁning several indices and multiple constraints setting property limits. a fig. 7. (a) the effect of alloying on room temperature speci ﬁc yield strength for al, mg, ti and fe, and conventional alloys based on these elements. the alloy yield strengths are signi ﬁcantly higher than the base element, while the density changes are marginal. (b) the effect of alloying on room temperature speci ﬁc yield strength for ccas as a function of the number of principal elements."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 83,
+    "text": "as a function of the number of principal elements. the range in densities shrinks while theyield strengths shift to higher values. the unary systems are labeled inside black cir-cles. the binary and ternary systems are: (1) re-w, (2) mo-w, (3) nb-ta-w, (4) mo-ni,(5) cr-ni, (6) ni-ti, (7) al-nb-ti, (8) cr-fe-ni, (9) co-cr-ni, (10) fe-ni, (11) fe-mn-ni,(12) co-mn-ni, (13) co-fe-ni, (14) cu-ni, (15) cu-zn, (16) co-ni, (17) pb-sn, and (18)li-mg."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 84,
+    "text": "(15) cu-zn, (16) co-ni, (17) pb-sn, and (18)li-mg. the quaternaries and above use data from 3d tm ccas, refractory ccas, ccabronzes and brasses, and light metal ccas.s. gorsse et al. acta materialia 135 (2017) 177 e187 184 robust assessment must compare many properties for a given application over a range of relevant temperatures. the main pur- pose of the present analysis is not to show that any cca alloy class is superior to existing, commercial alloys, but rather to identify in which property domains exp"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 85,
+    "text": "t rather to identify in which property domains experimental ccas have already achieved some success, so that future efforts can focus on evaluating other properties requirements for which data are not yet available. ten- sile ductility and environmental resistance are the ﬁrst such com- parisons suggested for structural materials 81 , and others can include fracture toughness, fatigue performance and creep resis- tance (for high temperature structural applications)."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 86,
+    "text": "ce (for high temperature structural applications). by de ﬁnition, reducing alloy density improves speci ﬁc proper- ties. the present work visually illustrates this bene ﬁt by showing how entire alloy families can provide new design options by ﬁlling the density gaps between conventional alloy families. the use of al and ti as principal alloy elements in 3d transition metal and re- fractory metal ccas is largely responsible for this shift."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 87,
+    "text": "metal ccas is largely responsible for this shift. more sys- tematic pursuit of the approach to ﬁll density gaps in propertiesspace is suggested as a direction for future work. this is alreadybeing pursued not only in 3d transition metal ccas, but also in refractory metal ccas 64,65 and in the family of light metal alloys 56,57,82 . broader efforts in these directions are suggested. throughout history, the evolution of materials from the few tens of natural materials used by humans (stone, wood ) to the hun"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 88,
+    "text": "materials used by humans (stone, wood ) to the hun- dreds of thousands of current engineering materials can be regar- ded as a process of ﬁlling the property space 72 . it is worth noticing that numerous ccas do not fall inside already populatedregions and do ﬁll empty areas of the material landscape, meaning that they exhibit a combination of properties that current materialsdo not provide. however, innovation in the ﬁeld of materials also requires the enhancement of their performance indices in order tobr"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 89,
+    "text": "ncement of their performance indices in order tobring an advantage for the considered applications. the present work emphases that the alloy design concept behind ccas offers a fig. 8. materials property space for room temperature yield strength vs density showing the effect of al addition on (a) the properties and (b) the resulting phases present for 3d tm ccas. fig. 9. materials property space for (a) room temperature yield strength vs density and (b) room temperature yield strength vs elongation illustra"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 90,
+    "text": "temperature yield strength vs elongation illustrating the in ﬂuence of al, ni, v and si on the properties of selected 3d tm ccas. the dashed lines give performance indices for light component in uniaxial tension (slope, s ¼1) in (a), and the product of strength and ductility (slope, s ¼ c01) in (b).s. gorsse et al. acta materialia 135 (2017) 177 e187 185 promising mean to expand the world of materials towards inter- esting gaps associated with improved properties."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 91,
+    "text": "- esting gaps associated with improved properties. microstructure and materials properties depend on the way the materials have been processed. there are relatively few cca studies dedicated to tailoring processing and microstructure in ccas. where these considerations have been explored, signi ﬁcant im- provements and a strong balance of properties can be achieved, seeref. 83 for a recent example. additional work to tailor micro- structures and properties by thermomechanical processing isrecommended. 3."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 92,
+    "text": "s by thermomechanical processing isrecommended. 3. conclusion in this work we conducted an alloy network analysis of ﬁve different families of ccas: 3d transition metal ccas, refractory metal ccas, light metal ccas, cca brasses and bronzes, and lanthanide ccas. the potential of the ccas as structural materials is evaluated graphically using alloy properties maps and performance indices. 3 d transition metal ccas and some of the refractory metal ccas uniquely ﬁll the gap between commercial titanium alloys an"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 93,
+    "text": "ﬁll the gap between commercial titanium alloys and steels or nickel alloys, while light metal ccas ﬁll the gap between mg alloys and ti alloys, providing new materials options for structuralapplications. in terms of the room temperature speci ﬁc yield strength, the best 3d transition metal ccas exceed all commercial alloys (including steels, stainless steels, ti, al, mg, ni and refractory alloys) in uniaxial loading and perform as well as the best mg alloys in beam bending."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 94,
+    "text": "orm as well as the best mg alloys in beam bending. where the maximum use temperature eliminates conventional mg-based and al-based alloys, and where cost ex- cludes ti-based alloys, 3d transition metal ccas emerge as the most attractive option in uniaxial loading, beam bending and panel bending. the room temperature speci ﬁc stiffness of the best 3d transition metal ccas is equivalent to the best commercial alloys in uniaxial loading, is better than steels and commercial ni and refractory al- loys in beam a"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 95,
+    "text": "nd commercial ni and refractory al- loys in beam and panel bending, but is poorer than mg, al and ti alloys in bending modes. the room temperature speci ﬁc yield strength and stiffness of refractory ccas do not compete with commercial alloys for any of the three loading conditions considered here. however, tempera- ture dependent yield strength edensity charts show that refractory ccas out-perform commercial ni alloys and 3d transition metalccas at 800 c14c and 1000 c14c, highlighting their potential intere"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 96,
+    "text": "and 1000 c14c, highlighting their potential interest. the effect of al on the mechanical properties and phases of 3d transition metal ccas is illustrated using composition trajectories. increasing al increases strength while decreasing density and ductility while transforming single-phase fcc microstructures to duplex fcc þbcc or fcc þb2 microstructures. the in ﬂuence of other elements (mo, nb, si, ti, v) are also illustrated."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 97,
+    "text": "elements (mo, nb, si, ti, v) are also illustrated. the best ccashave microstructures that are likely to contain signi ﬁcant amounts of one or more intermetallic phases. the graphical approach used here shows that the conventional alloying strategy of small elemental additions to a base element improves the room temperature speci ﬁc yield strength by increasing strength at a relatively constant density. however,increasing the number of principal elements, n, has a different ef- fect on the room temperature s"
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 98,
+    "text": "has a different ef- fect on the room temperature speci ﬁc yield strength of ccas. the overall yield strength increases with increasing n, while the density range shrinks from a broad span of roughly 500 e20000 kg m c03at n¼1 to a relatively narrow range of 6000 e9000 kg m c03atn c216. the present work gives a visual approach that identi ﬁes the most attractive alloys for structural applications, and these results are recommended as an aid to focus future studies on the most promising alloys."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 99,
+    "text": "focus future studies on the most promising alloys.acknowledgements sg would like to acknowledge dga (direction g c19en c19erale de l armement) for support through the ere program (ere 2015 600013). the authors thank adam pilchak for the support provided for this work. sg thanks raghavan srinivasan for the arrangements that were made to host him at wright state university. work by ons was supported through the air force onsite contract no. fa8650-15-d-5230 managed by ues, inc. we thank m."
+  },
+  {
+    "pdf_name": "2.pdf",
+    "chunk_id": 100,
+    "text": "fa8650-15-d-5230 managed by ues, inc. we thank m. ashby for providing helpful comments."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 0,
+    "text": "a series of high entropy alloys (heas), al xnbtimov, was produced by a vacuum arc-melting method. their microstructu res and compressive mechanical behavior at room temperature were investigated. it ha s been found that a single solid-solution phase with a body-centered cubic ( bcc) crystal structure forms in these alloys. among these alloys, al 0.5nbtimov reaches the highest yield st rength (1,625 mpa), which should be attributed to the considerable solid-solution strengthening behavior."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 1,
+    "text": "onsiderable solid-solution strengthening behavior. furthermore, serration and crackling noises near the yielding point was observed in the nbtimov alloy, which represents the first such reported phen omenon at room temperature in heas. in complicated intermetallic compounds and lead to brittleness, and thus, can deteriorate their properties. in recent years, a new alloy design concept that breaks the traditiona l principles of alloy design has been studied."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 2,
+    "text": "ona l principles of alloy design has been studied. high entropy alloys (h eas), which were proposed by yeh et al 1,2 , have attracted considerable attention around the world. heas contain five or more principal elements in equal or near-equal atomic ratios, in which all the atomic concentrations are between 5 and 35 , and none of them should be over 50 . different from the traditi onal alloys that form complex phases, heas may form simple solid-solution structures like the f ace-centered cubic (fcc) and bod"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 3,
+    "text": "ctures like the f ace-centered cubic (fcc) and body-centered cubic (bcc) ones. heas demonstrate superior potential for engi neering applications due to their high strength, hardness, wear resistance, high-te mperature softening resistance a nd oxidation resistance 3,4 . the most commonly-used transition elemen ts include cu, al, ni, fe, cr, ti, co, et al. heas with improved mechanical and functional properties were investigated durin g the past several years 5 10 ."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 4,
+    "text": "investigated durin g the past several years 5 10 . some new heas were fabricated, for example, single-crystal, micro- and nano-wire scale heas, and their properties were investig ated 11,12 . recently, w 25nb25mo 25ta25 and w 20nb20mo 20ta20v20 13,14 refractory heas which possess high yield strength a nd high stability at elevat ed temperatures were explored to meet the demands of aerospace applications. in this study, a new kind of refractory hea, in cluding the high-melting temperatures elements nb, mo, a"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 5,
+    "text": "g the high-melting temperatures elements nb, mo, and v, and the low-density elements al and ti, we re prepared by arc melting and their microstructures and room-temperature mechanical properties were investigated. the influen ce of al content on the phase formation and yield strength in these alloys was discussed. it is es pecially interesting to note that the al 0.25nbtimov, al 0.5nbtimov, and nbtimov heas show je rky flows and crackling noises at room temperature around th e yield point, which has seldom"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 6,
+    "text": "erature around th e yield point, which has seldom been observed among heas studied so far. 2. experimental procedures the chemical compositions of the prepared al xnbtimov alloys (the x value in molar ratios, x 0, 0.25, 0.5, 0.75, 1, and 1.5, respectively) are shown in table 1. these alloys are designed as al 0, al 0.25, al0.5, al 0.75, al 1, and al 1.5. all alloy ingots were fa bricated by non-consumable arc-melting the mixture of high-purity metals with puritie s better than 99.5 weight percen t (wt."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 7,
+    "text": "th puritie s better than 99.5 weight percen t (wt. ) under an argon atmosphere with high-purity molten ti as a trap for residual oxygen. in order to decrease the aluminum losses, the other elements, i.e., nb, ti, mo, and v, were re-melted four times first, then al is added to the pre-melted ingots, and all the constituents were re-melted four times to ensure the chemical homogeneity of the alloys. all the liquid states we re held for 5 minutes during each melting event."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 8,
+    "text": "e re held for 5 minutes during each melting event. the prepared alloy buttons with about 11 mm in thic kness and 30 mm in diameter were then cut into various shapes to study their microstr uctures and compressive properties. the microstructures and properties of the alloys were investigated in the as-cast state. the crystal structure was identified with x-ray diffraction (xrd) using a philips apd-10 diffractometer with cu kα radiation."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 9,
+    "text": "hilips apd-10 diffractometer with cu kα radiation. the microstructural investigation was performed with a zeiss supra 55 scanning entropy 2014 , 16 872 electron microscope (sem) equippe d with the energy-dispersive sp ectrometry (eds) and backscatter electron (bse) detector. cylindrical specimens for compressive tests were 3.0 mm in diameter and 6 mm in height, and were tested with an mts 809 ma terials testing machine at room temperature under strain rates of 5 10 5, 5 10 4, 5 10 3, and 5 10 2 s 1. table 1."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 10,
+    "text": "f 5 10 5, 5 10 4, 5 10 3, and 5 10 2 s 1. table 1. chemical compositions (in at ) of as-cast al xnbtimov (x 0.25, 0.5, 0.75, 1, and 1.5) alloys (dr is short for de ndrite, and id for interdendrite). alloy regions al ti v nb mo al0.25nbtimov dr (white) 5.4 22.0 22.1 25.5 25.0 id (grey) 6.5 24.6 24.9 23.6 20.4 al0.5nbtimov dr (white) 9.8 19.9 20.4 24.3 25.6 id (grey) 14.6 25.3 24.1 21.0 15.0 id (black) 10.8 35.7 20.9 18.9 13.7 al0.75nbtimov dr (white) 14.2 20.7 20.5 22.5 22.2 id (grey) 15.0 22.3 21.4 21.6 19."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 11,
+    "text": "7 20.5 22.5 22.2 id (grey) 15.0 22.3 21.4 21.6 19.7 alnbtimov dr (white) 17.6 16.9 19.0 21.9 24.6 id (grey) 23.7 21.5 20.7 20.0 14.1 al1.5nbtimov dr (white) 27.7 16.0 17.8 18.2 20.4 id (grey) 32.8 19.2 17.0 18.0 13.0 3. results 3.1. crystal structure the x-ray diffraction patterns of the as-cast samples for the al xnbtimov alloy series are shown in figure 1a. all major diffraction peaks are identif ied as belonging to a typical body-centered-cubic (bcc) solid-solution phase, which i ndicates that adding al"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 12,
+    "text": "d-solution phase, which i ndicates that adding al to this ki nd of heas has little effect on the phase formation. when the ratio of al increases to 1.5, several minor peaks consistent with ordered phases appear in the xrd pattern of the al 1.5nbtimov alloy. this trend may be due to the fact that the elemental al tends to interact with other all oying elements and when the addition of al surpasses the solid-solubility limit in the alloy, it is more likely to precipitate in ordered phases."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 13,
+    "text": "t is more likely to precipitate in ordered phases. nevertheless, the peak intensity of the ordered phase is much less than that of the bcc solid solution phase, indicating that the main phase in alloys is still the diso rdered solid-solution phase , which is due to the high-entropy effects that impede the form ation of a substantial ordered-phase. furthermore, the magnified scans for the braggs peaks of (110) with 2 θ between 39 40º are illustrated in figure 1b."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 14,
+    "text": "h 2 θ between 39 40º are illustrated in figure 1b. as shown in this image, the position of the (110) peak changes slightly corresponding to the different al addition levels, wh ich could be obtained in terms of the changing lattice constant trend in fi gure 2, as shown below. according to the bragg equation: 2s i ndn (1) where d is the distance between neighboring planes, θ is the diffraction angle, and λ is the wavelength of the copper target. we could infer that the d has a negative correlation with 2 θ."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 15,
+    "text": "er that the d has a negative correlation with 2 θ. moreover, the d value for the bcc structure could be calculated as follows: entropy 2014 , 16 873 22 2ad hkl (2) where a is the lattice constant, h, k, and l are the crystal plane parameters. so it is easy to observe that the lattice-constant varia tion can reflect the (110) p eak changing trend. when x 0.75, the lattice constant keeps dropping. hence, the (110) peak shifts towards a higher 2 θ value. however, when x 1.0 it increases to 3."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 16,
+    "text": "2 θ value. however, when x 1.0 it increases to 3.201 å, which means that the peak shifts towards a lower 2 θ value. finally it decreases again as the (110) peak shifts towards a highest value at x 1.5. the precise values of the lattice constant, melting point, and radius of each element are listed in table 2. figure 1. (a) xrd patterns of the as-cast al xnbtimov ( x 0, 0.25, 0.5, 0.75, 1, and 1.5) alloys. (b) the detailed scans for the peaks of (110) of bcc solid solutions. entropy 2014 , 16 874 figure 2."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 17,
+    "text": "c solid solutions. entropy 2014 , 16 874 figure 2. the lattice parameters, and yield stre ngth as a function of al content in alxnbtimov alloys. table 2. the crystal structures, lattice parameters, atomic sizes and calculated melting temperatures for al xnbtimov alloys. alloy al0 al0.25 al0.5 al0.75 al1 al1.5 nb ti mo v al crystal structure bcc bcc bcc bcc bcc bcc ordered phase bcc hcp bcc bcc bcc lattice parameter (å) 3.211 3.206 3.203 3.191 3.201 3.186 - - - - - atomic radius (å) - - - - - - 1.47 1.46 1."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 18,
+    "text": "- - - - atomic radius (å) - - - - - - 1.47 1.46 1.40 1.35 1.43 t m (k) 2,448 2,359 2,280 2,209 2,145 2,035 2,750 1,946 2,895 2,202 933.5 : the hexagonal close packing; : see equation (6). 3.2. microstructure the representative sem backscatter images of the al xnbtimov alloys are shown in figure 3, and the energy dispersive x-ray spectrometry (eds) phase composition results are given in table 1. these sem pictures demonstrate typical dendrite structures with two apparent contra sts, which indicate the dendri"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 19,
+    "text": "two apparent contra sts, which indicate the dendrite and interdendrite structur e, as shown by the arrows, and they are both bcc solid-solution phases corresponding to xrd patterns. it could be obs erved from the eds data that the dendrites are enriched in mo and nb, while the in terdendrites are enriched in al a nd ti. this trend can be explained by the fact that mo and nb possess much higher melti ng points, and they are more likely to solidify first to form dendrites."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 20,
+    "text": "e more likely to solidify first to form dendrites. on the other hand, al and ti possess relatively lower melting points, and they have the most negative enthalpy, thus, they tend to so lidify later and combine toge ther as interdendrites during the cooling process. all the melting points of these elements are listed in table 2. with increasing the addition of al, the ma in structure does not change much and it still retains a dendritic entropy 2014 , 16 875 morphology. as for al 0."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 21,
+    "text": "tic entropy 2014 , 16 875 morphology. as for al 0.5 in figure 3c, there are clearly two kinds of dendrites in terms of their size, which is ascribed to the different cooli ng-speed distribution in the copper mold. figure 3. sem backscattering-electron images of the microstructures in the as-cast alxnbtimov (x 0 ( a), 0.25 ( b), 0.5 (c), 0.75 ( d), 1 ( e), and 1.5 ( f)) alloys. 3.3. compressive properties figure 4 illustrates the compressive e ngineering stress-strain curve for al xnbtimov alloys under a str"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 22,
+    "text": "ss-strain curve for al xnbtimov alloys under a strain rate of 5 10 4 s 1 at room temperature. the corresponding yield strength and pl astic strain are listed in table 3. most of the invest igated alloys show hi gh yield strength, and th e fracture stresses are over 2,000 mpa. moreover, it can be s een that with the addition of al, the yield strength fluctuates without regularity, and the ductili ty shows a downward tr end. when x 0, the pl astic strain reaches the maximum (about 25 ). for x 0."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 23,
+    "text": "c strain reaches the maximum (about 25 ). for x 0.5, the yield strength of alloys keeps increa sing with increasing al content, and at x 0.5, this strength reaches its maximum (1,625 mpa). then the further addition of al makes the yield strength drop down to 1,260 mpa when x 0.75, while it increase again at x 1, and it falls to the minimum (500 mpa) at x 1.5. by co mparing tables 3 and 4 it can be seen that this entropy 2014 , 16 876 variation in yield strength tendency is totally different from that of the"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 24,
+    "text": "gth tendency is totally different from that of the atomic-size differences, so it cannot be explained in terms of th e traditional concept that a large lattice distortion should could cause a high yield strength. besi des, the relationships between the la ttice constant, yield strength, and the x content of each alloy are shown in figure 2. it is interesting to note that there are potential correlations between the lattice-constant and yield strength."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 25,
+    "text": "s between the lattice-constant and yield strength. according to equa tion (2), the lattice constant variation could represent the value of d. figure 2 demonstrates th at d decreases with increasing al content, which will make the dislocation more diffi cult to move. when the dislocation moves along the plane, which possesses the largest d, its resistance to glide and the lattic e distortion is the least. thus, it would need less energy to deform and tends to move easily."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 26,
+    "text": "ed less energy to deform and tends to move easily. on the co ntrary, it would be difficult for dislocations to move if the d decreases, which could enhance the solid-so lution strengthening and improve the yield strength 15 . here , the d plays a critical role. howe ver, the yield stress cannot keep on raising with the al addition, as shown in figure 2, where, for example, when x 0.75 and 1.5, when d drops to a certain value, the yield strength would decrease rath er than increase."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 27,
+    "text": "eld strength would decrease rath er than increase. except for the brittle al 1.5 alloy due to the ordered stru cture, the yield strength trend could be explained by both the solution hardening and binding energy, which gives a maximum strength at x 0.5. it is interesting that some serrations and crackli ng noises in were observed al 0, al 0.25 and al 0.5 alloys around the yield point in figure 4. in order to in vestigate this kind serration behavior in detail, compression experiments were performed at room"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 28,
+    "text": "l, compression experiments were performed at room temperature on the nbtimov alloys under four different strain rates to study the effect of strain rate on crackling noise. table 3. the yield strength, fractur e strain, and hardness of al xnbtimov alloys at room temperature. alloy al0 al0.25 al0.5 al0.75 al1 al1.5 σy (mpa) 1,200 1,250 1,625 1,260 1,375 500 ε ( ) 25.62 12.91 11.25 7.5 2.5 1.3 hardness (hv) 440.7 460.1 486.5 516.6 536.6 556.4 figure 4. engineering stress vs."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 29,
+    "text": "516.6 536.6 556.4 figure 4. engineering stress vs. engineering strain curves of al xnbtimov alloys. 5 10-4s-1 entropy 2014 , 16 877 it is notable that in figure 5a, there are clear nbtimov serrations occu rring around the yield point. figure 5b is s magnification of the compressive stress-st rain curve of nbtimov at four different strain rates, which illustrates that all strain rates show serrations. in fi gure 5(b), for the st rain rate of 5 10 2 s 1, the critical serration stress is about 1,200 mpa and di"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 30,
+    "text": "ritical serration stress is about 1,200 mpa and disappears at 1,600 mpa, with an upward saw tooth. at a constant strain rates of 5 10 3 s 1 and 5 10 4 s 1, there is a decrease on the critical stress, which is about 1,100 mpa, and then it disappears at 1,500 mpa and 1,300 mpa, respectively. as the strain rate decreases to 5 10 5 s 1, the serration become very gentle and only several saw teet h exist on this curve, with the critical stress increasing to 1,300 mpa, which is related to the influence of cottrell"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 31,
+    "text": "mpa, which is related to the influence of cottrell s locking and unlocking function on dislocation movements 16 . figure 5. (a) stress-strain curve of nbtimov alloy. ( b) local magnification around the yield points. 4. discussion 4.1. phase selection a parameter, ω, was proposed recently to describe the mutual influence between δhmix 17 19 and δsmix, which provides a clearer and easier method to predict the phase formation when designing a muti-component composition."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 32,
+    "text": "ation when designing a muti-component composition. ω is defined as: entropy 2014 , 16 878 mm i x mixts h (3) where hmix is the enthalpy of mixing for the multi-com ponent alloy system with n elements which can be determined from the following equation 20 : mix 1, jn ij i j iicc (4) where ωij ( 4 hmix ab ) is the regular melt-inter action para meter between ith and jth elements, and hmix ab is the mixing enthalpy of binary liquid alloys, which can be obtained from 21 ."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 33,
+    "text": "ary liquid alloys, which can be obtained from 21 . according the boltamenn s hypotheses, ᇞsmix is the mixing entropy of n-elements regular solution defined as follows: 1(l n)n mix i i isr c c (5) where c i is the molar percent of ith element, 1n i ic , and r is the gas constant ( 8.314 jk 1mol 1). for the equi-atomic ratio of an n-element alloys , the entropy of mixing would reach the maximum. tm is the melting temperature of the n-elem ents alloy, which is ca lculated as follows: 1()n mi m i itc t (6) wher"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 34,
+    "text": "ca lculated as follows: 1()n mi m i itc t (6) where the (t m)i, is the melting point of the ith component alloy. from equation (3), the ω value could predict which factor possesse s the dominant role. if ω 1, tδsmix is the predominant part of the free energy, and it tends to form a solid-solution phase rather than compounds. the larger ω is, the easier for the solid-solution formation. another important parameter affecting the phase formation is the atomic-size difference, δ, which is defined as follows 22"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 35,
+    "text": "ize difference, δ, which is defined as follows 22 : 2 1(1 )n i i ircr (7) where n is the number of the elements in the alloys, c i is the atomic percentage of the ith component, 1n ii irc r is the average atomic radius, and r i is the atomic radius, which could be obtained from 23 . because multiple elements with different atomic sizes co-exist in alloys, whic h will lead to the large atomic-size difference and deepen the extent of ordering of multi-compone nt high-entropy alloys (mhas) 24 , we should take"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 36,
+    "text": "nt high-entropy alloys (mhas) 24 , we should take the effect of δ on the phase formation into consideration. as previously reported, ω 1.1, δ 6.6 could be used as the criteria for forming a high-entropy stabilized solid-soluti on phase 25 . in this work, the parameters, ω and δ, of al xnbtimov alloys are calculated according to equations (3) and (7), a nd the corresponding results are listed in table 4. the calculation required phys icochemical and thermodynamic parameters for the constituent elements which"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 37,
+    "text": "amic parameters for the constituent elements which are partly given in table 2. wi th increasing al content, the ω value decreases from 10.256 to 1.78, which entropy 2014 , 16 879 indicates that the effect of mixing of entropy on the solid-solution formation weaken. the δ value decreases from 3.42 to 2.93 , as plotted in figure 6( a), which indicates that the al addition leads to the decreased lattice distortion energy of the solid solution."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 38,
+    "text": "d lattice distortion energy of the solid solution. de spite these larg e changes of ω and δ, their values meet the requirement of forming single solid solutions ( ω 1.1, δ 6.6 ). table 4. the ᇞsmix, ᇞhmix, tm, ω, vec, and δ of al xnbtimov alloys. alloys ᇞsmix (j k mol) ᇞhmix (kj mol) tm (k) ω vec δ ( ) al1.5nbtimov 13.25 15.14 2035.1 1.78 4.45 2.93 alnbtimov 13.38 12.8 2145.3 2.242 4.6 3.14 al0.75nbtimov 13.33 11.12 2209 2.65 4.68 3.16 al0.5nbtimov 13.14 8.99 2279.9 3.33 4.78 3.22 al0.25nbtimov 12.71 6."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 39,
+    "text": "8.99 2279.9 3.33 4.78 3.22 al0.25nbtimov 12.71 6.256 2359 4.79 4.88 3.31 nbtimov 11.52 2.75 2448.25 10.256 5 3.42 figure 6. (a) the curves of ω and δ as a function of al content for al xnbtimov (x 0, 0.25, 0.5, 0.75, 1, and 1.5) alloys. ( b) the relationship between the vec and al cont ent of alloys. furthermore, this bcc structure corresponds to the prediction of the valence electron concentration (vec). in al xnbtimov alloys, the elements nb, mo, and v exhibi t a bcc crystal struct ure (see table 2), and"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 40,
+    "text": "hibi t a bcc crystal struct ure (see table 2), and the al element always acts as a bcc stabilizer. t hus, all these factors are in favor of forming a bcc structure in the present alloys. guo 26 mentione d that vec can be used to quantitatively predict the phase stability for bcc or fcc phases in heas: when vec 8.0, a single fcc phase will be stable in alloys; at 6.87 vec 8.0, a mixed bcc and fcc will co -exist, and a sole bcc phase exists when vec 6.87."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 41,
+    "text": "-exist, and a sole bcc phase exists when vec 6.87. here, the vec value can be defined as follows: 1()n ii ivec c vec (8) where (vec) i is the vec of the ith element. the vec values for constituent elements are from 26 . the vec in the studied alloys are shown in figure 6b, with increasing the al addition, the vec value entropy 2014 , 16 880 decreases from 5 to 4.45, which could meet the bc c-forming requirement. therefore, the bcc phase is stable in this alloy system. 4.2."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 42,
+    "text": "the bcc phase is stable in this alloy system. 4.2. strengthening mechanism in al xnbtimov alloys, each atom can be regarded as a solute atom, which can occupy the a crystal- lattice site randomly in the bcc structure. a disloca tion has a stress field asso ciated with it. solute atoms, especially when their sizes ar e too large or too small in relation to the size of the host atom, are also centers of elastic strains. a vacancy ( i.e., a vacant lattice site) can also be considered a point source of dilation."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 43,
+    "text": "can also be considered a point source of dilation. consequently, the stress fields from these sources (dislocations and point defects) can interact and mutually exert forces, which could cause huge resistance to the dislocations movement, and hence enhance the solid-solution strengthening behavior. furthermore, the relationship between the strengthening, δσ, and the concentration, c of the solute atoms is expressed as follows 27 29 : nc (9) where, n 0.5 27 ."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 44,
+    "text": "ressed as follows 27 29 : nc (9) where, n 0.5 27 . the concentration, c, of heas is c onsiderably higher than that of traditional alloys due to the substitutional solute atoms 28 . so it is reasonable that a greater solid-solution strengthening effect induce s a higher yield st rength in heas (see table 3) . it can be seen that in figure 7, with the increase of the d pameter, the yield strength in creases, and when x 0.5, the lattice parameter is 3.203 å (in table 2), and the strength reaches its maximum."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 45,
+    "text": "in table 2), and the strength reaches its maximum. figure 7. the relationship between lattice parameters and yield strengths of alxnbtimov alloys. as for x 0.75 and 1.5 in figure 7, there is a limit for d to control the dislocation movement. if d is smaller than what it needs to be and there are few dislocations being motivated or with the ability to move, it will lead to dislocation pile-up groups, and then stress concentration would occur."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 46,
+    "text": "groups, and then stress concentration would occur. thus, even a small load applied on the alloy can generate a huge local strain. this kind of strain energy around the entropy 2014 , 16 881 dislocation is considerably large. when alloys cannot deform easily to release this strain energy because of the resistance mentioned above, they w ould not endure the small stress before fracture but have to crack to relieve this inst ability."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 47,
+    "text": "re but have to crack to relieve this inst ability. therefore, the lattice consta nt has an optimal value for a high yield strength. 4.3. serration phenomena the typical quantitative model for serrated yielding was described by cottrell, in which the average migration speed of dislocations, v f (m s), between two obstacles can be defined as follows 16 : 1 ( )w f f fmt lvtt b (10) where l (m) is the average length between the obstacles; t f is the time needed for dislocations to migrate between two obstacles;"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 48,
+    "text": "for dislocations to migrate between two obstacles; t w is the average waiting time for dislocations ahead of obstacles; ρm is the density of mobile dislocatio ns; b is the burgers vector, and is the strain rate. the serrated flow is characte rized by a critical strain, εc, in substitutional alloys, which is the minimum strain needed for the onset of the serrations in the stress-strain curve. it could be expressed as follows 30 : exp( )m cm k ek t (11) where m c is the critical strain, typical ( m β) values"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 49,
+    "text": "m c is the critical strain, typical ( m β) values are between 2 and 3 fo r substitutional alloys 30 , me is the vacancy-migration energy, k is the constant, and t is the absolute temperature. the strain rate could reflect the critical strain magnitude and influence the appearan ce and disappearance of serrated flows. the strain rate determines the time that the dislocations or grain boundaries take to overcome these obstacles and have a dramatic ef fect on the conditions of the portevin le chate lier (plc)"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 50,
+    "text": "he conditions of the portevin le chate lier (plc) effect 31 . within a waiting time of tw, solute atoms will move towards dislocations, with the stress field created by dislocations as the driving force. if tw is long enough or the drift velocity of the solutes is fast enough, the solute atoms would induce a huge solu te atmosphere around the dislocation, called a cottrell atmosphere, which has the effect of locki ng-in the dislocation, ma king it necessary to apply more force to free the dislocation from t"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 51,
+    "text": "to apply more force to free the dislocation from the atmo sphere. on the other hand, as the applied stress becomes large enough, these dislocati ons will eventually avoid the lock of the solute atmosphere and move again, bringing tensile for ces to these solute, and leading to the cottrell atmosphere moving towards dislocations. if the migr ation speed of the cottrell atmos phere produced in the dislocation field is far larger than the dislocations moving ra te, the solutes will lag behind the moving disloc"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 52,
+    "text": "te, the solutes will lag behind the moving dislocation and induce large drag forces on it, but once the disl ocations are motivated to move, they could avoid the cottrell atmosphere and move towards the next obstacle under a small stress, so then the plc effect will appear. however, if the strain capacity reach es a certain value or the strain rate is too low, there seems to be a lower limit of strain rate to produce the serration. in the present study, as discussed in section 3."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 53,
+    "text": ". in the present study, as discussed in section 3.3, the amplitude of serration was influen ced by the compressive strain rate. in this strain rate scope from 5 10 5 s 1 to 5 10 2 s 1, the amplitude of serratio n reaches its maximum with the 5 10 3 s 1. then with the strain rate increases or decreases, like 5 10 5 s 1 or 5 10 2 s 1, the serration of nbtimov alloy tends to be difficult to observe or even disappears."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 54,
+    "text": "nds to be difficult to observe or even disappears. it should be noted entropy 2014 , 16 882 that the concept of the cottrell atmo sphere was first proposed for steels 32 , and has not been applied to heas yet. more investigations and studies ar e needed to confirm this possible mechanism. 5. conclusions in conclusion, a refractory heas system, al xnbtimov, is designed and fabricated by arc melting. it is found that single solid-solution phases with si mple bcc structures and typical dendrite form can be obs"
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 55,
+    "text": "cc structures and typical dendrite form can be observed in these alloys. these alloys have high compression yi eld strengths, attributed to solid-solution strengthening. in addition, a serrati on behavior and crackling noise were found in the stress-strain curves of the nbtimov alloys at room temperature, which is reported for the first time in heas. further studies need to be done to investig ate this kind of serrati on behavior and crackling noises in these refractory heas."
+  },
+  {
+    "pdf_name": "3.pdf",
+    "chunk_id": 56,
+    "text": "ior and crackling noises in these refractory heas. conflicts of interest state any potential conflicts of interest here or the authors declare no conflict of interest ."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 0,
+    "text": "abstract article info article history: received 14 september 2017received in revised form 19 october 2017accepted 17 november 2017 available online 21 november 2017an almo 0.5nbta 0.5tizr baseline alloy was shown earlier to have good high temperature strength but poor ductility below 600 c due to coarse intermetallic grain boundary particles and a continuous ordered b2 matrix phase. systematic composition changes intended to remove the deleterious microstructural features and to improvemechanical properties"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 1,
+    "text": "tural features and to improvemechanical properties were explored in the present work. the baseline alloy and the new alloys studied here, almo 0.5nbta 0.5tizr 0.5, alnbta 0.5tizr 0.5,a l0.5mo0.5nbta 0.5tizr and al 0.25nbtatizr, all had an ordered b2 matrix crystal structure. additionally, coherent bcc nanoscale precipitates were present at a high volume fraction insidethe b2 matrix grains in almo 0.5nbta 0.5tizr, al 0.5mo0.5nbta 0.5tizr and al 0."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 2,
+    "text": "0.5nbta 0.5tizr, al 0.5mo0.5nbta 0.5tizr and al 0.25nbtatizr, and or coarse, grain- boundary particles existed in almo 0.5nbta 0.5tizr and almo 0.5nbta 0.5tizr 0.5. the mechanical properties were assessed with microhardness and compression testing at 25 c and 1000 c. al 0.5mo0.5nbta 0.5tizr showed the highest hardness (hv 6.4 gpa) and strength ( σ0.2 2350 mpa) at 25 c and modest strength ( σ0.2 579 mpa) at 1000 c. almo 0.5nbta 0.5tizr 0.5had the highest strength ( σ0."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 3,
+    "text": "0.5nbta 0.5tizr 0.5had the highest strength ( σ0.2 935 mpa) at 1000 c, but was brittle at 25 c. high-temperature deformation produced a desirable microstructure in al 0.5mo 0.5nbta 0.5tizr and al0.25nbtatizr alloys consisting of a continuous bcc phase and discontinuous b2 nano-precipitates. the relationships between the composition, microstructure, and properties were identi ﬁed and discussed. 2017 elsevier ltd. all rights reserved."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 4,
+    "text": "discussed. 2017 elsevier ltd. all rights reserved.keywords: high entropy alloysuperalloymicrostructuremechanical properties and discussion3.1. x-ray diffraction analysis and alloy density x-ray diffraction (xrd) patterns of the four modi ﬁed alloys after hip and annealing at 1400 c are given in fig. 1 . the diffraction peaks in these alloys correspond to a single-phase bcc crystal structure, with the lattice parameter changing with composition ( table 1 ). xrd of the base almo 0.5nbta 0."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 5,
+    "text": "ition ( table 1 ). xrd of the base almo 0.5nbta 0.5tizr alloy conducted in previous work clearly showed the presence of two bcc phases 11,19 . detailed tem and apt phase analysis in almo 0.5nbta 0.5tizr revealed that one is a disor- dered bcc (a2) phase enriched with nb and ta with the lattice param- etera 326.9 pm, and another is an ordered b2 phase enriched with al and zr with a 330.4 pm 18,19 . reducing the amount of zr in the almo 0.5nbta 0.5tizr 0."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 6,
+    "text": "ng the amount of zr in the almo 0.5nbta 0.5tizr 0.5alloy resulted in a single bcc crystal structure with a 326.9 pm ( fig. 1 a). additional removal of mo (alnbta 0.5tizr 0.5alloy) retained a single-phase bcc structure, but with an increased lat- tice parameter a 330.6 pm ( fig. 1 b). according to the x-ray diffrac- tion analysis, the reduced al content alloy (al 0.5mo0.5nbta 0.5tizr) also contained a single bcc phase with a lattice parameter a 323.3 pm (fig."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 7,
+    "text": "cc phase with a lattice parameter a 323.3 pm (fig. 1 c), which is the average value of the lattice parameters of the bcc and b2 phases in the base almo 0.5nbta 0.5tizr alloy. finally, the alloy with a reduced al and mo content replaced with ta (al0.25nbtatizr) has a bcc crystal structure with a 330.0 pm, similar to the al, zr-rich phase in the base alloy. the alloy density was measured using a helium pycnometer and the results are given in table 1 ."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 8,
+    "text": "pycnometer and the results are given in table 1 . the density values calculated using the rule of mixtures of pure elements, eq. (1), are also given in table 1 for com- parison. ρcalc¼x cimi x civi ð1þ in eq. (1),ci,miandviare the atomic fraction (taken from table 2 ), atomic mass, and atomic volume of element i, respectively. the mea- sured density is always higher than the calculated density, which is an indication that the average atomic volume of the elements in each of the alloys is smaller than the a"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 9,
+    "text": "ements in each of the alloys is smaller than the average atomic volume of the pure ele- ments, i.e. the elements experience some constraints (shrinkage) in the studied alloys. the atomic volume reduction is 1 in these alloys.the atomic volume reduction is an indication of formation of some degree of covalency in the bonds between the elements and may also indicate ordering. 3.2. microstructure of the annealed alloys3.2.1. almo 0.5nbta 0.5tizr the microstructure of the base almo 0.5nbta 0."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 10,
+    "text": "izr the microstructure of the base almo 0.5nbta 0.5tizr alloy was report- ed in detail elsewhere 11,12,18,19 . sem-bse images show the micro- structure consisted of equiaxed grains, with low-angle subgrain boundaries inside the grains and coarse intermetallic particles at graintable 1 lattice parameters of the bcc phase, a, alloy density, ρ(measured vs. calculated), vickers micro-hardness, hv, and room temperature compression properties (young s modulus, e,y i e l d stress, σ0."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 11,
+    "text": "operties (young s modulus, e,y i e l d stress, σ0.2, fracture stress, σf, and fracture strain, εf) of the studied rheas. alloy no. alloy id a pmρ g cm3hv gpae gpaσ0.2 mpaσf mpaεf 1 almo 0.5nbta 0.5tizr 326.9 330.4 7.4 7.31 5.8 0.1 122 2197 2370 4.1 2 almo 0.5nbta 0.5tizr 0.5 326.9 7.4 7.32 6.2 0.1 133 1320 1.0 3 alnbta 0.5tizr 0.5 330.6 7.1 7.02 5.0 0.1 124 1352 1357 1.3 4a l 0.5mo0.5nbta 0.5tizr 328.3 8.1 7.96 6.4 0.1 132 2350 2460 3.2 5a l 0.25nbtatizr 330.0 9.4 9.27 4.9 0.1 118 1745 1830 3."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 12,
+    "text": "25nbtatizr 330.0 9.4 9.27 4.9 0.1 118 1745 1830 3.8 table 2chemical composition (in at. ) of the studied alloys and phases in these alloys determinedusing sem eds analysis. alloy constituent al mo nb ta ti zr almo 0.5nbta 0.5tizr alloy 17.6 10.1 21.1 10.6 20.9 19.7grains 16.7 11.1 21.7 11.0 22.9 16.6 gb particles 36.6 2.5 8.1 2.5 8.6 41.7 almo 0.5nbta 0.5tizr 0.5 alloy 20.7 12.7 22.3 13.6 20.2 10.4 grains 20.6 12.3 22.9 13.3 22.5 8.4gb particles 37.7 1.2 12.2 3.6 9.9 35.3 alnbta 0.5tizr 0.5 alloy 25.8 0 24."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 13,
+    "text": "2 3.6 9.9 35.3 alnbta 0.5tizr 0.5 alloy 25.8 0 24.8 13.5 24.1 11.8al 0.5mo0.5nbta 0.5tizr alloy 9.8 11.2 24.5 13.6 21.4 19.5 al0.25nbtatizr alloy 5.0 0 26.0 28.9 21.1 19.0500 o.n. senkov et al. materials and design 139 (2018) 498 511 boundaries (gbs) ( fig. 2 a). the chemical composition of the alloy, ma- trix grains and gb particles is given in table 2 . the gb particles are rich in al and zr while the matrix grains are slightly depleted with these elements, relative to the alloy composition."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 14,
+    "text": "these elements, relative to the alloy composition. the volume fraction of the gb particles was estimated to be 6 12 , depending on the loca- tion in the alloy. a detailed analysis using converged beam electron dif- fraction (cbed) revealed that the gb intermetallic particles have an ordered hexagonal crystal structure (space group p6 3 mcm) 20 .a veryﬁne, basket-weave nano-lamellar structure was identi ﬁed at high magni ﬁcations inside the grains ( fig. 2 b)."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 15,
+    "text": "high magni ﬁcations inside the grains ( fig. 2 b). it consists of continuous chan- nels of an ordered b2 phase and cuboidal and or plate-like disordered a2 (bcc) phase between the channels ( fig. 3 ). these phases are coher- ent with each other and exhibit continuous lattice registry with a cube- on-cube orientation relationship described by 100 bcc 100 b2, 001 bcc 001 b2 18 . the precipitate dimensions in two orthogonal directions parallel to the precipitate edges vary from 10 to 55 nm and from 25 to 55 nm"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 16,
+    "text": "e edges vary from 10 to 55 nm and from 25 to 55 nm, respectively. the width of the b2 channels is 7.0 1.0 nm. the volume fraction of the disordered bcc phase was estimated to be 62 2 19 . 3.2.2. almo 0.5nbta 0.5tizr 0.5 sem-bse micrographs of the annealed almo 0.5nbta 0.5tizr 0.5alloy are shown in fig. 4 . the low magni ﬁcation microstructure looks similarto that from the base alloy, almo 0.5nbta 0.5tizr. it consists of equiaxed grains and dark-contrast second-phase gb particles ( fig. 4 a)."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 17,
+    "text": "rk-contrast second-phase gb particles ( fig. 4 a). however, unlike almo 0.5nbta 0.5tiz, the higher magni ﬁcation bse images do not show contrast modulations inside the grains ( fig. 4 b), suggesting that the matrix grains are likely single-phase. xeds analysis reveals that the gb particles have high concentrations of al and zr and their compo- sition is similar to the gb particles in the base alloy ( table 2 ). the com- position of the grains is only slightly different from the composition of the alloy."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 18,
+    "text": "ghtly different from the composition of the alloy. a stem-haadf micrograph taken from the interface between a darker contrast gb precipitate phase and a lighter contrast intragranular (matrix) phase is shown in fig. 5 . the intragranular region is a single phase. a selected area diffraction analysis revealed that this phase has an ordered b2 crystal structure. for example, the (100) super-lattice re- ﬂections indicating ordering are clearly seen in the 001 zone axis of the b2 (intragranular) phase (inset in"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 19,
+    "text": "one axis of the b2 (intragranular) phase (inset in fig. 5 ). a low-angle boundary consisting of an array of dislocation can also be seen inside the matrix grain in fig. 5 . super-x xeds composition maps were acquired from the region of the almo 0.5nbta 0.5tizr 0.5thinned foil indicated by the haadf micro- graph in fig. 5 . the xeds spectra were only used to describe general trends in composition. as shown in the elemental maps, fig."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 20,
+    "text": "composition. as shown in the elemental maps, fig. 6 ,t h eg b particle has a higher concentration of al and zr and reduced fig. 3. stem-haadf images of the nano-phase structure present inside the grains of almo 0.5nbta 0.5tizr. (a) cuboidal and plate-like precipitates of a disordered bcc phase are separated by continuous channels of an ordered b2 phase. (b) the fast fourier transforms (shown inside the red squares) reveal an ordered b2 structure for the dark c hannels and a disordered a2 (bcc) structure fo"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 21,
+    "text": "k c hannels and a disordered a2 (bcc) structure for the cuboidal precipitates. fig. 2. almo 0.5nbta 0.5tizr: (a) low-magni ﬁcation sem bse micrograph showing grains, a subgrain structure inside the grains and dark intermetallic particles at grain boundaries. (b) high magni ﬁcation bse image revealing a two-phase, basket-weave nano-lamellar structure inside the grains.501 o.n. senkov et al. materials and design 139 (2018) 498 511 concentrations of other elements relative to the matrix (b2) phase, which is in"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 22,
+    "text": "nts relative to the matrix (b2) phase, which is in agreement with sem eds ( table 2 ). the regions on both sides of a subgrain boundary inside the matrix show the same composi- tion as the matrix phase, further indicating a single b2 phase matrix microstructure. 3.2.3. alnbta 0.5tizr 0.5 sem bse images of annealed alnbta 0.5tizr 0.5are shown in fig. 7 .l o w magni ﬁcation micrographs of this mo-free alloy reveal a coarse-grained (mm size scale), equiaxed single-phase microstructure and complete absence of c"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 23,
+    "text": "gle-phase microstructure and complete absence of coarse gb precipitates typical in almo 0.5nbta 0.5tizr and almo 0.5nbta 0.5tizr 0.5rheas ( fig. 7 a). higher magni ﬁcation micro- graphs show no evidence of the modulated two-phase structure inside the equiaxed grains. fig. 7 b shows a triple point and grain boundaries be- tween three large grains. a dark contrast phase with a thin, serrated morphology is present uniformly along the grain boundaries."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 24,
+    "text": "y is present uniformly along the grain boundaries. the dark contrast and jaggedness of the grain boundary look similar to inter-granular cracks. however, a tem fib sample extracted and thinned along a similar grain boundary veri ﬁed that the contrast was caused bya second phase with a lower average atomic number, and no voids or inter-granular cracks we re detected along gbs. a stem-haadf micrograph of a gb region showing two adjacent matrix grains and a darker contrast, second phase along the gb in shown i"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 25,
+    "text": "ker contrast, second phase along the gb in shown in fig. 8 . the matrix grains are single phase with an ordered b2 crystal structure, based on the inset selected area diffraction pattern of a 001 zone axis of the b2 phase. element ordering is revealed by the presence of faint (100) super-lattice re ﬂections. xeds composition maps from the same region are also shown in fig. 8 . qualitatively, the darker contrast gb phase was rich in al and zr compared with the b2 intra-granular phase."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 26,
+    "text": "and zr compared with the b2 intra-granular phase. the overall composition of the gb phase in this modi ﬁed alloy is similar to the composition of the ordered hexagonal phase in the base alloy. this al-zr intermetallic is surrounded by a re- gion de ﬁcient in al and zr and higher in ta, which appears as a bright- contrast layer in the haadf images. despite the reduction in zr and mo concentration, the microstructure still contains a thin layer of the secondary intermetallic al-zr phase along high-angle grai"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 27,
+    "text": "ry intermetallic al-zr phase along high-angle grain boundaries. 3.2.4. al 0.5mo0.5nbta 0.5tizr the effect on the microstructure by reducing al was very different from reducing zr. sem bse micrographs of al 0.5mo 0.5nbta 0.5tizr (al was decreased by half relative to the base alloy) are shown in fig. 9 . the low magni ﬁcation bse image shows an equiaxed grain microstruc- ture with needle-like features inside the grains ( fig. 9 a)."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 28,
+    "text": "eedle-like features inside the grains ( fig. 9 a). a lamellar eutectic-like two-phase microstructure is present along high- and low-angle gbs ( fig. 9 b). high magni ﬁcation images of the grain interior revealed an orthogonally aligned nanoscale microstructure of two dis- tinct phases ( fig. 9 c), nearly identical to the base alloy nanoscale micro- structure. subgrain boundaries within the equiaxed grains are also present and look similar to those in the almo 0.5nbta 0.5tizr base alloy."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 29,
+    "text": "r to those in the almo 0.5nbta 0.5tizr base alloy. the needle-like features inside grains consist of three phases with dis- tinct z contrasts ( fig. 9 d). the core of the needles consists of a bristle of a dark phase surrounded by a bright phase. this core is surrounded by another dark phase, which also contains ﬁne spherical bright parti- cles at the boundary with the matrix ( fig. 9 d). xeds chemical analysis of the bright- and dark- contrast phases inside the needle-like features and at grain subgrain bo"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 30,
+    "text": "the needle-like features and at grain subgrain boundaries (i.e. in the locations containing coarse particles of these phases) shows that the bright phase is enriched in mo, nb and ta, while the dark phase is rich in al and zr. the dark core bristle is heavily rich in zr. stem-haadf micrographs of al 0.5mo0.5nbta 0.5tizr are shown in fig. 10 . an edge of a needle-like precipitate surrounded by the two- phase nanoscale microstructure is seen at the top of fig. 10 a."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 31,
+    "text": "le microstructure is seen at the top of fig. 10 a. the nano- scale microstructure consists of a higher average atomic number phase of rounded cuboidal precipitates aligned along 100 orientations in a lower average atomic number continuous matrix ( fig. 10 b). the inset sadp shows (100) superlattice re ﬂections indicating sublattice ordering in at least one of the nanoscale phases. the nanoscale precipitate phase fig. 4. almo 0.5nbta 0.5tizr 0."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 32,
+    "text": "precipitate phase fig. 4. almo 0.5nbta 0.5tizr 0.5: (a) low-magni ﬁcation bse micrograph showing grains and dark intermetallic particles at grain boundaries. (b) high magni ﬁcation bse image revealing a single-phase structure inside the grains. fig. 5. almo 0.5nbta 0.5tizr 0.5: stem-haadf image acquired along the 001 zone axis of the intragranular b2 phase bordering an ordered intermetallic gb particle. the selectedarea diffraction pattern (sadp) shown in the insert was taken from the area indicatedby the"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 33,
+    "text": "he insert was taken from the area indicatedby the arrow.502 o.n. senkov et al. materials and design 139 (2018) 498 511 was of the same size scale of the disordered bcc cuboidal precipitates in the base alloy microstructure but was not as periodic, and only a single precipitate morphology was present. xeds elemental maps acquired near the needle-like precipitate are shown in fig. 11 . the lighter contrast phase ( fig."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 34,
+    "text": "own in fig. 11 . the lighter contrast phase ( fig. 10 )h a sac o m p o s i t i o n higher in mo, nb, and ta compared to the darker contrast matrix phase rich in al and zr. the partitioning of elements in the nanoscale phases is similar to the as-received base alloy microstructure in which bcc pre- cipitates (rich in mo, nb, and ta) are present in a continuous b2 matrix (rich in al and zr). bright- ﬁeld and dark- ﬁeld micrographs of the nano- scale microstructure revealed that, in similar fashion to the base"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 35,
+    "text": "ture revealed that, in similar fashion to the base rhea, the precipitate phase is a disordered solid solution a2 (bcc) phase while the continuous matrix is an ordered b2 phase. the phases in the needle-like precipitate (at the top and in the center of the xeds scan)have the same composition as the nano-scale intra-granular phases, with the exception of the acicular feature in the center, which has a high concentration of zr ( fig. 11 )."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 36,
+    "text": "which has a high concentration of zr ( fig. 11 ). it is possible that bristles of almost pure zr precipitated inside grains in the annealed alloy, which are nuclei for the formation of the needle-like two-phase precipitates. 3.2.5. al 0.25nbtatizr the al 0.25nbtatizr rhea has even less al than the previous alloy and all mo is replaced with ta. sem bse micrographs of this alloy are showninfig. 12 .t h el o w e rm a g n i ﬁcation bse images reveal a microstructure consisting of equiaxed grains and a well-dev"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 37,
+    "text": "cture consisting of equiaxed grains and a well-developed subgrain structure inside the grains ( fig. 12 a). no coarse gb particles are present. higher magni ﬁcation micrographs show a two-phase nanoscale interpen- etrating microstructure, with the two phases coarsened at grain subgrain boundaries ( fig. 12 b), similar to the base alloy. a stem-haadf micrograph of a thin foil, which was extracted from a grain interior by fib, is shown in fig. 13 ."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 38,
+    "text": "rom a grain interior by fib, is shown in fig. 13 . the nanoscale microstructure consists of brighter contrast cuboidal and plate-like precipitates in a darker contrast continuous matrix. the lighter contrast precipitates co- alesce together to form larger structures but remain aligned along cube face directions. complimentary bf and df micrographs were acquired with the electron beam parallel to the 001 zone axis of the nanoscale microstructure and are shown in fig. 14 ."
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 39,
+    "text": "anoscale microstructure and are shown in fig. 14 . the inset 001 sadp taken with a large selected area aperture over both phases is consistent with a bcc crystal structure. the contrast observed in the dark- ﬁeld micro- graph indicates that the continuous channels of the matrix phase are an ordered b2 structure while the cuboidal precipitates are a disordered bcc solid solution phase. while the morphology of the bcc precipitates is slightly different from the periodic plate and cube structure in the base rh"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 40,
+    "text": "e periodic plate and cube structure in the base rhea composition, the phases present in the nanoscale micro- structure are the same. a region of the nanoscale microstructure and grain boundary was compositionally mapped using super-x tem fig. 7. sem bse micrographs of alnbta 0.5tizr 0.5showing (a) equiaxed grain structure and (b) a secondary phase present at grain boundaries. fig. 6. super-x xeds compositional maps acquired at the boundary between the intermetallic precipitate and the intragranular phase in"
+  },
+  {
+    "pdf_name": "5.pdf",
+    "chunk_id": 41,
+    "text": "etallic precipitate and the intragranular phase in annealed almo 0.5nbta 0.5tizr 0.5.503 o.n. senkov et al. materials and design 139 (2018) 498 511 xeds. similar to the nanoscale microstructure of the base alloy, the or- dered continuous matrix is rich in al and zr while the disordered precip- itate phase has a higher concentration of nb and ta (no mo in this modi ﬁed composition). the coarser precipitates at subgrain grain boundaries, similar to those shown in fig."
+  }
+]

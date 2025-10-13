@@ -1,0 +1,8 @@
+Reaction equation,AlMo0.5NbTa0.5TiZr,Al0.4Hf0.6NbTaTiZr,CrMo0.5NbTa0.5TiZr,HfNbTaTiZr
+L! bcc1 (TL),2046,2238,2877,2290
+L! bcc1 (TS),1791,2021,1913,2131
+bcc1! bcc2,â,1318,â,1258
+bcc1! bcc2 + hcp,â,1290,â,"1092, 992"
+bcc1! Laves,â,â,1542,â
+bcc1! Ti3Al,1131,â,â,â
+bcc1! Ti3Al + Al2Zr3,1068,â,â,â

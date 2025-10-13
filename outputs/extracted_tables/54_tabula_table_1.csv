@@ -1,0 +1,10 @@
+Temperature C,Yield stress,Peak stress,Peak strain,Stress at 25%,Temperature,C,Yield,Peak,Peak.1,Fracture,Fracture.1
+,MPa,MPa,%,MPa,,,stress,stress,strain,stress,strain
+%23,1058,1211,1.5,a 1135,,,MPa,MPa,%,MPa,
+600,561,e,e,1140,23.0,,1246,1270,0.5,1087,1.7
+800,552,e,e,1283,600.0,,862,1597,13,1597,13
+1000,548,1008,16,763,800.0,,846,1536,16,1509,17
+1200,506,803,12,725,1000.0,,842,1454,14,1370,19
+1400,421,467,9,331,1200.0,,735,943,4.2,802,7.5
+1600,405,600,27,597,1400.0,,656,707,1.6,e,e
+a Room temperature fracture stress. Fracture occurs at 3 1â4 2.6%.,,,,,1600.0,,477,479,0.95,e,e
